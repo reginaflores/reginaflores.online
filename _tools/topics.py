@@ -56,7 +56,7 @@ TAXONOMY = {
         "Climate & environment": [r"\bclimate\b", r"\benvironment\w*", r"\bpollution\b", r"\bsustainab\w*"],
         "Ecology": [r"\becolog\w*", r"\becosystems?\b"],
         "Anthropocene": [r"\banthropocene\b"],
-        "Energy & waste": [r"\benergy\b", r"\bwaste\b", r"\brecycl\w*"],
+        "Energy": [r"\benergy\b"],
     },
     "Culture & ideas": {
         "Critical & speculative design": [r"\bcritical design\b", r"\bspeculative\b", r"\bdesign fiction\b", r"\bcritical\b"],
